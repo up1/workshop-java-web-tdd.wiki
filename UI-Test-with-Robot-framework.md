@@ -28,3 +28,10 @@ Run on Mac or Linux
 $export PATH=.:$PATH
 $robot demo.robot
 ```
+
+### Working with Selenium Grid
+```
+Open Browser   http://143.198.221.38:8080/somkiat/   browser=chrome
+    ...  remote_url=http://159.65.4.4:4444/wd/hub
+    ...  desired_capabilities=browserName:chrome
+```
