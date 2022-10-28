@@ -2,7 +2,7 @@ demo.robot
 ```
 *** Settings ***
 Library   SeleniumLibrary
-# Test Teardown   Close Browser
+Test Teardown   Close Browser
 
 *** Test Cases ***
 ตรวจสอบหน้าแรกว่าถูกต้อง
